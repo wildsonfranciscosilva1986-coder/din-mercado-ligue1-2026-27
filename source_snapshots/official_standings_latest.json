@@ -1,6 +1,6 @@
 {
   "url": "https://ma-api.ligue1.fr/championship-standings/1/general?season=2026",
-  "retrieved_at_brt": "2026-11-27T15:50-03:00",
+  "retrieved_at_brt": "2026-11-30T19:21-03:00",
   "payload": {
     "competitionType": "championship",
     "season": 2026,
@@ -35,31 +35,22 @@
           "gameWeekStartingRank": 1
         },
         "againstGoals": 12,
-        "forGoals": 25,
+        "forGoals": 27,
         "forGoalsAway": 0,
-        "goalsDifference": 13,
-        "wins": 8,
+        "goalsDifference": 15,
+        "wins": 9,
         "winsAway": 0,
         "draws": 2,
         "losses": 1,
-        "played": 11,
-        "points": 26,
+        "played": 12,
+        "points": 29,
         "gameWeekStartingRank": 1,
         "rank": 1,
         "rankDelta": 0,
-        "higherWinsInARow": 8,
-        "yellowCards": 10,
+        "higherWinsInARow": 9,
+        "yellowCards": 11,
         "redCards": 0,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_15",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 3
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_159",
             "resultLetter": "w",
@@ -95,12 +86,22 @@
               "home": 2,
               "away": 3
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_7",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 2,
+              "away": 0
+            }
           }
         ],
         "allSeasonResults": [
           "d",
           "d",
           "l",
+          "w",
           "w",
           "w",
           "w",
@@ -141,32 +142,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 2
         },
-        "againstGoals": 10,
+        "againstGoals": 11,
         "forGoals": 21,
         "forGoalsAway": 0,
-        "goalsDifference": 11,
+        "goalsDifference": 10,
         "wins": 7,
         "winsAway": 0,
         "draws": 2,
-        "losses": 2,
-        "played": 11,
+        "losses": 3,
+        "played": 12,
         "points": 23,
         "gameWeekStartingRank": 2,
         "rank": 2,
         "rankDelta": 0,
         "higherWinsInARow": 3,
-        "yellowCards": 23,
+        "yellowCards": 26,
         "redCards": 0,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_14",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 4,
-              "away": 3
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_6",
             "resultLetter": "l",
@@ -202,6 +194,15 @@
               "home": 4,
               "away": 0
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_44",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 0
+            }
           }
         ],
         "allSeasonResults": [
@@ -216,224 +217,11 @@
           "w",
           "w",
           "w",
+          "l",
           null
         ]
       },
       "3": {
-        "clubId": "l1_championship_club_2026_158",
-        "clubIdentity": {
-          "id": "l1_championship_club_2026_158",
-          "shortId": 158,
-          "name": "LOSC Lille",
-          "officialName": "Lille",
-          "shortName": "LOSC",
-          "displayName": "LOSC Lille",
-          "businessName": "LOSC",
-          "trigram": "LIL",
-          "primaryColor": "#E41B13",
-          "secondaryColor": "#211E5F",
-          "assets": {
-            "logo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_128x128_7bf9576cddda33d2c1ebd966f44779d3.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_512x512_39a605746d9cf4eb12d9cd4f63adb27c.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_768x768_94fd86e26028c4bb869925a35e8d901a.png"
-            },
-            "whiteLogo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_158_128x128_102d4146c2293181a53afac9ea79cd90.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_158_512x512_73cd15f2ed622b7add8c45d36ff70663.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_158_768x768_f3a30e0b1e98dad02e576283da10d8df.png"
-            }
-          },
-          "preferMonochromeLogo": false,
-          "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 3
-        },
-        "againstGoals": 8,
-        "forGoals": 14,
-        "forGoalsAway": 0,
-        "goalsDifference": 6,
-        "wins": 6,
-        "winsAway": 0,
-        "draws": 3,
-        "losses": 2,
-        "played": 11,
-        "points": 21,
-        "gameWeekStartingRank": 3,
-        "rank": 3,
-        "rankDelta": 0,
-        "higherWinsInARow": 2,
-        "yellowCards": 16,
-        "redCards": 1,
-        "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_44",
-            "resultLetter": "d",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_9",
-            "resultLetter": "d",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_6",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_14",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 2
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_159",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 0,
-              "away": 1
-            }
-          }
-        ],
-        "allSeasonResults": [
-          "w",
-          "d",
-          "w",
-          "w",
-          "l",
-          "w",
-          "d",
-          "d",
-          "w",
-          "w",
-          "l",
-          null
-        ]
-      },
-      "4": {
-        "clubId": "l1_championship_club_2026_159",
-        "clubIdentity": {
-          "id": "l1_championship_club_2026_159",
-          "shortId": 159,
-          "name": "Olympique Lyonnais",
-          "officialName": "Lyon",
-          "shortName": "OL",
-          "displayName": "Olympique Lyonnais",
-          "businessName": "OL",
-          "trigram": "OL",
-          "primaryColor": "#0F23AA",
-          "secondaryColor": "#E5202E",
-          "assets": {
-            "logo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_128x128_019eb4a1eab9b4c9b89829cbcbbeb1de.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_512x512_1a9c2cd8f58fba433bb5cd568b3de7d0.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_768x768_b150a2edf914d9beed162e1c40d00db4.png"
-            },
-            "whiteLogo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_159_128x128_7882d2a5ef4500c28d900929d2bbacd2.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_159_512x512_a1c764bf2f259fec9203b37c51c34a49.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_159_768x768_336109f324a909be13010cf201ba37e1.png"
-            }
-          },
-          "preferMonochromeLogo": false,
-          "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 4
-        },
-        "againstGoals": 9,
-        "forGoals": 16,
-        "forGoalsAway": 0,
-        "goalsDifference": 7,
-        "wins": 6,
-        "winsAway": 0,
-        "draws": 2,
-        "losses": 3,
-        "played": 11,
-        "points": 20,
-        "gameWeekStartingRank": 4,
-        "rank": 4,
-        "rankDelta": 0,
-        "higherWinsInARow": 1,
-        "yellowCards": 14,
-        "redCards": 1,
-        "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_30",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 2,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_13",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 2,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_37",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 2,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_44",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 2,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_158",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 0,
-              "away": 1
-            }
-          }
-        ],
-        "allSeasonResults": [
-          "w",
-          "d",
-          "w",
-          "d",
-          "w",
-          "l",
-          "w",
-          "l",
-          "w",
-          "l",
-          "w",
-          null
-        ]
-      },
-      "5": {
         "clubId": "l1_championship_club_2026_1",
         "clubIdentity": {
           "id": "l1_championship_club_2026_1",
@@ -463,31 +251,22 @@
           "gameWeekStartingRank": 5
         },
         "againstGoals": 17,
-        "forGoals": 24,
+        "forGoals": 26,
         "forGoalsAway": 0,
-        "goalsDifference": 7,
-        "wins": 6,
+        "goalsDifference": 9,
+        "wins": 7,
         "winsAway": 0,
         "draws": 0,
         "losses": 5,
-        "played": 11,
-        "points": 18,
-        "gameWeekStartingRank": 5,
-        "rank": 5,
+        "played": 12,
+        "points": 21,
+        "gameWeekStartingRank": 3,
+        "rank": 3,
         "rankDelta": 0,
         "higherWinsInARow": 5,
         "yellowCards": 17,
         "redCards": 1,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_37",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 2,
-              "away": 5
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_5",
             "resultLetter": "w",
@@ -523,6 +302,15 @@
               "home": 2,
               "away": 3
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_2",
+            "resultLetter": "w",
+            "side": "away",
+            "score": {
+              "home": 0,
+              "away": 2
+            }
           }
         ],
         "allSeasonResults": [
@@ -537,10 +325,11 @@
           "w",
           "w",
           "l",
+          "w",
           null
         ]
       },
-      "6": {
+      "4": {
         "clubId": "l1_championship_club_2026_44",
         "clubIdentity": {
           "id": "l1_championship_club_2026_44",
@@ -570,31 +359,22 @@
           "gameWeekStartingRank": 6
         },
         "againstGoals": 12,
-        "forGoals": 19,
+        "forGoals": 20,
         "forGoalsAway": 0,
-        "goalsDifference": 7,
-        "wins": 5,
+        "goalsDifference": 8,
+        "wins": 6,
         "winsAway": 0,
         "draws": 3,
         "losses": 3,
-        "played": 11,
-        "points": 18,
-        "gameWeekStartingRank": 6,
-        "rank": 6,
+        "played": 12,
+        "points": 21,
+        "gameWeekStartingRank": 4,
+        "rank": 4,
         "rankDelta": 0,
-        "higherWinsInARow": 3,
-        "yellowCards": 16,
+        "higherWinsInARow": 4,
+        "yellowCards": 18,
         "redCards": 0,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_158",
-            "resultLetter": "d",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_30",
             "resultLetter": "l",
@@ -630,6 +410,15 @@
               "home": 0,
               "away": 1
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_90",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 0
+            }
           }
         ],
         "allSeasonResults": [
@@ -644,10 +433,119 @@
           "w",
           "w",
           "w",
+          "w",
           null
         ]
       },
-      "7": {
+      "5": {
+        "clubId": "l1_championship_club_2026_158",
+        "clubIdentity": {
+          "id": "l1_championship_club_2026_158",
+          "shortId": 158,
+          "name": "LOSC Lille",
+          "officialName": "Lille",
+          "shortName": "LOSC",
+          "displayName": "LOSC Lille",
+          "businessName": "LOSC",
+          "trigram": "LIL",
+          "primaryColor": "#E41B13",
+          "secondaryColor": "#211E5F",
+          "assets": {
+            "logo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_128x128_7bf9576cddda33d2c1ebd966f44779d3.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_512x512_39a605746d9cf4eb12d9cd4f63adb27c.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_768x768_94fd86e26028c4bb869925a35e8d901a.png"
+            },
+            "whiteLogo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_158_128x128_102d4146c2293181a53afac9ea79cd90.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_158_512x512_73cd15f2ed622b7add8c45d36ff70663.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_158_768x768_f3a30e0b1e98dad02e576283da10d8df.png"
+            }
+          },
+          "preferMonochromeLogo": false,
+          "isInFrenchChampionship": true,
+          "gameWeekStartingRank": 3
+        },
+        "againstGoals": 10,
+        "forGoals": 15,
+        "forGoalsAway": 0,
+        "goalsDifference": 5,
+        "wins": 6,
+        "winsAway": 0,
+        "draws": 3,
+        "losses": 3,
+        "played": 12,
+        "points": 21,
+        "gameWeekStartingRank": 5,
+        "rank": 5,
+        "rankDelta": 0,
+        "higherWinsInARow": 2,
+        "yellowCards": 22,
+        "redCards": 1,
+        "seasonResults": [
+          {
+            "opponentClubId": "l1_championship_club_2026_9",
+            "resultLetter": "d",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_6",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_14",
+            "resultLetter": "w",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 2
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_159",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 0,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_26",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 2,
+              "away": 1
+            }
+          }
+        ],
+        "allSeasonResults": [
+          "w",
+          "d",
+          "w",
+          "w",
+          "l",
+          "w",
+          "d",
+          "d",
+          "w",
+          "w",
+          "l",
+          "l",
+          null
+        ]
+      },
+      "6": {
         "clubId": "l1_championship_club_2026_30",
         "clubIdentity": {
           "id": "l1_championship_club_2026_30",
@@ -676,32 +574,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 7
         },
-        "againstGoals": 15,
-        "forGoals": 17,
+        "againstGoals": 16,
+        "forGoals": 21,
         "forGoalsAway": 0,
-        "goalsDifference": 2,
-        "wins": 5,
+        "goalsDifference": 5,
+        "wins": 6,
         "winsAway": 0,
         "draws": 2,
         "losses": 4,
-        "played": 11,
-        "points": 17,
-        "gameWeekStartingRank": 7,
-        "rank": 7,
+        "played": 12,
+        "points": 20,
+        "gameWeekStartingRank": 6,
+        "rank": 6,
         "rankDelta": 0,
         "higherWinsInARow": 3,
-        "yellowCards": 26,
+        "yellowCards": 27,
         "redCards": 0,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_159",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 2,
-              "away": 1
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_44",
             "resultLetter": "w",
@@ -737,6 +626,15 @@
               "home": 2,
               "away": 3
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_33",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 4,
+              "away": 1
+            }
           }
         ],
         "allSeasonResults": [
@@ -749,6 +647,115 @@
           "l",
           "w",
           "w",
+          "w",
+          "l",
+          "w",
+          null
+        ]
+      },
+      "7": {
+        "clubId": "l1_championship_club_2026_159",
+        "clubIdentity": {
+          "id": "l1_championship_club_2026_159",
+          "shortId": 159,
+          "name": "Olympique Lyonnais",
+          "officialName": "Lyon",
+          "shortName": "OL",
+          "displayName": "Olympique Lyonnais",
+          "businessName": "OL",
+          "trigram": "OL",
+          "primaryColor": "#0F23AA",
+          "secondaryColor": "#E5202E",
+          "assets": {
+            "logo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_128x128_019eb4a1eab9b4c9b89829cbcbbeb1de.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_512x512_1a9c2cd8f58fba433bb5cd568b3de7d0.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_768x768_b150a2edf914d9beed162e1c40d00db4.png"
+            },
+            "whiteLogo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_159_128x128_7882d2a5ef4500c28d900929d2bbacd2.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_159_512x512_a1c764bf2f259fec9203b37c51c34a49.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_159_768x768_336109f324a909be13010cf201ba37e1.png"
+            }
+          },
+          "preferMonochromeLogo": false,
+          "isInFrenchChampionship": true,
+          "gameWeekStartingRank": 4
+        },
+        "againstGoals": 12,
+        "forGoals": 17,
+        "forGoalsAway": 0,
+        "goalsDifference": 5,
+        "wins": 6,
+        "winsAway": 0,
+        "draws": 2,
+        "losses": 4,
+        "played": 12,
+        "points": 20,
+        "gameWeekStartingRank": 7,
+        "rank": 7,
+        "rankDelta": 0,
+        "higherWinsInARow": 1,
+        "yellowCards": 17,
+        "redCards": 1,
+        "seasonResults": [
+          {
+            "opponentClubId": "l1_championship_club_2026_13",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 2,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_37",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 2,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_44",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 2,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_158",
+            "resultLetter": "w",
+            "side": "away",
+            "score": {
+              "home": 0,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_9",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 3
+            }
+          }
+        ],
+        "allSeasonResults": [
+          "w",
+          "d",
+          "w",
+          "d",
+          "w",
+          "l",
+          "w",
+          "l",
+          "w",
+          "l",
           "w",
           "l",
           null
@@ -783,32 +790,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 8
         },
-        "againstGoals": 12,
-        "forGoals": 14,
+        "againstGoals": 13,
+        "forGoals": 17,
         "forGoalsAway": 0,
-        "goalsDifference": 2,
-        "wins": 4,
+        "goalsDifference": 4,
+        "wins": 5,
         "winsAway": 0,
         "draws": 5,
         "losses": 2,
-        "played": 11,
-        "points": 17,
+        "played": 12,
+        "points": 20,
         "gameWeekStartingRank": 8,
         "rank": 8,
         "rankDelta": 0,
         "higherWinsInARow": 3,
-        "yellowCards": 21,
+        "yellowCards": 23,
         "redCards": 0,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_7",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 0
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_158",
             "resultLetter": "d",
@@ -844,6 +842,15 @@
               "home": 1,
               "away": 1
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_159",
+            "resultLetter": "w",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 3
+            }
           }
         ],
         "allSeasonResults": [
@@ -858,10 +865,227 @@
           "l",
           "d",
           "d",
+          "w",
           null
         ]
       },
       "9": {
+        "clubId": "l1_championship_club_2026_6",
+        "clubIdentity": {
+          "id": "l1_championship_club_2026_6",
+          "shortId": 6,
+          "name": "RC Lens",
+          "officialName": "Lens",
+          "shortName": "RC Lens",
+          "displayName": "Rc Lens",
+          "businessName": "RC Lens",
+          "trigram": "RCL",
+          "primaryColor": "#FFD500",
+          "secondaryColor": "#C51315",
+          "assets": {
+            "logo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_128x128_0c59b9fd66a5c5256756a19fba1239ee.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_512x512_d08b45acce8a87d13b938cde8974362f.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_768x768_9a9e318ebf1e93428b8bab52abb1d705.png"
+            },
+            "whiteLogo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2026_1_6_128x128_8874ea37284e20ac7723d633b56b6d59.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2026_1_6_512x512_faecaf03c4e4ab02beb5fe01a2db1041.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2026_1_6_768x768_f468cbb89da6b4f18a8bf9c89a22b14f.png"
+            }
+          },
+          "preferMonochromeLogo": false,
+          "isInFrenchChampionship": true,
+          "gameWeekStartingRank": 11
+        },
+        "againstGoals": 18,
+        "forGoals": 23,
+        "forGoalsAway": 0,
+        "goalsDifference": 5,
+        "wins": 5,
+        "winsAway": 0,
+        "draws": 2,
+        "losses": 5,
+        "played": 12,
+        "points": 17,
+        "gameWeekStartingRank": 9,
+        "rank": 9,
+        "rankDelta": 0,
+        "higherWinsInARow": 3,
+        "yellowCards": 19,
+        "redCards": 2,
+        "seasonResults": [
+          {
+            "opponentClubId": "l1_championship_club_2026_90",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 2,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_158",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_1",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 2
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_16",
+            "resultLetter": "d",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_37",
+            "resultLetter": "w",
+            "side": "away",
+            "score": {
+              "home": 2,
+              "away": 5
+            }
+          }
+        ],
+        "allSeasonResults": [
+          "w",
+          "l",
+          "l",
+          "d",
+          "l",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "d",
+          "w",
+          null
+        ]
+      },
+      "10": {
+        "clubId": "l1_championship_club_2026_16",
+        "clubIdentity": {
+          "id": "l1_championship_club_2026_16",
+          "shortId": 16,
+          "name": "Toulouse FC",
+          "officialName": "Toulouse",
+          "shortName": "Toulouse FC",
+          "displayName": "Toulouse Fc",
+          "businessName": "Toulouse FC",
+          "trigram": "TFC",
+          "primaryColor": "#2a1c6d",
+          "secondaryColor": "#FFFFFF",
+          "assets": {
+            "logo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_128x128_a5add8c2d780e5d231b1b2732e313eeb.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_512x512_a7be4e575396227614acc0ed47083503.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_768x768_a4cff640ab69e9471d89ba21b39a3e03.png"
+            },
+            "whiteLogo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_16_128x128_5f537fde304461624897801ca1823a9a.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_16_512x512_25195c2f3a53f0b636512dc39af30a63.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_16_768x768_20fdcf38f1431fa117ef41b2e0a7d137.png"
+            }
+          },
+          "preferMonochromeLogo": false,
+          "isInFrenchChampionship": true,
+          "gameWeekStartingRank": 12
+        },
+        "againstGoals": 17,
+        "forGoals": 19,
+        "forGoalsAway": 0,
+        "goalsDifference": 2,
+        "wins": 4,
+        "winsAway": 0,
+        "draws": 5,
+        "losses": 3,
+        "played": 12,
+        "points": 17,
+        "gameWeekStartingRank": 10,
+        "rank": 10,
+        "rankDelta": 0,
+        "higherWinsInARow": 1,
+        "yellowCards": 25,
+        "redCards": 0,
+        "seasonResults": [
+          {
+            "opponentClubId": "l1_championship_club_2026_33",
+            "resultLetter": "d",
+            "side": "home",
+            "score": {
+              "home": 0,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_1",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 2,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_15",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 3,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_6",
+            "resultLetter": "d",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_14",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 3,
+              "away": 2
+            }
+          }
+        ],
+        "allSeasonResults": [
+          "l",
+          "d",
+          "l",
+          "d",
+          "w",
+          "d",
+          "w",
+          "d",
+          "l",
+          "w",
+          "d",
+          "w",
+          null
+        ]
+      },
+      "11": {
         "clubId": "l1_championship_club_2026_14",
         "clubIdentity": {
           "id": "l1_championship_club_2026_14",
@@ -890,32 +1114,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 9
         },
-        "againstGoals": 22,
-        "forGoals": 22,
+        "againstGoals": 25,
+        "forGoals": 24,
         "forGoalsAway": 0,
-        "goalsDifference": 0,
+        "goalsDifference": -1,
         "wins": 5,
         "winsAway": 0,
         "draws": 2,
-        "losses": 4,
-        "played": 11,
+        "losses": 5,
+        "played": 12,
         "points": 17,
-        "gameWeekStartingRank": 9,
-        "rank": 9,
+        "gameWeekStartingRank": 11,
+        "rank": 11,
         "rankDelta": 0,
         "higherWinsInARow": 3,
-        "yellowCards": 22,
+        "yellowCards": 25,
         "redCards": 1,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_90",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 4,
-              "away": 3
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_15",
             "resultLetter": "w",
@@ -951,6 +1166,15 @@
               "home": 1,
               "away": 1
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_16",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 3,
+              "away": 2
+            }
           }
         ],
         "allSeasonResults": [
@@ -965,10 +1189,11 @@
           "l",
           "l",
           "d",
+          "l",
           null
         ]
       },
-      "10": {
+      "12": {
         "clubId": "l1_championship_club_2026_7",
         "clubIdentity": {
           "id": "l1_championship_club_2026_7",
@@ -997,32 +1222,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 10
         },
-        "againstGoals": 9,
+        "againstGoals": 11,
         "forGoals": 10,
         "forGoalsAway": 0,
-        "goalsDifference": 1,
+        "goalsDifference": -1,
         "wins": 4,
         "winsAway": 0,
         "draws": 4,
-        "losses": 3,
-        "played": 11,
+        "losses": 4,
+        "played": 12,
         "points": 16,
-        "gameWeekStartingRank": 10,
-        "rank": 10,
+        "gameWeekStartingRank": 12,
+        "rank": 12,
         "rankDelta": 0,
         "higherWinsInARow": 2,
         "yellowCards": 15,
         "redCards": 0,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_9",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 0
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_37",
             "resultLetter": "d",
@@ -1058,234 +1274,30 @@
               "home": 1,
               "away": 1
             }
-          }
-        ],
-        "allSeasonResults": [
-          "d",
-          "l",
-          "w",
-          "d",
-          "l",
-          "w",
-          "w",
-          "d",
-          "l",
-          "w",
-          "d",
-          null
-        ]
-      },
-      "11": {
-        "clubId": "l1_championship_club_2026_6",
-        "clubIdentity": {
-          "id": "l1_championship_club_2026_6",
-          "shortId": 6,
-          "name": "RC Lens",
-          "officialName": "Lens",
-          "shortName": "RC Lens",
-          "displayName": "Rc Lens",
-          "businessName": "RC Lens",
-          "trigram": "RCL",
-          "primaryColor": "#FFD500",
-          "secondaryColor": "#C51315",
-          "assets": {
-            "logo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_128x128_0c59b9fd66a5c5256756a19fba1239ee.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_512x512_d08b45acce8a87d13b938cde8974362f.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_768x768_9a9e318ebf1e93428b8bab52abb1d705.png"
-            },
-            "whiteLogo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2026_1_6_128x128_8874ea37284e20ac7723d633b56b6d59.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2026_1_6_512x512_faecaf03c4e4ab02beb5fe01a2db1041.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2026_1_6_768x768_f468cbb89da6b4f18a8bf9c89a22b14f.png"
-            }
-          },
-          "preferMonochromeLogo": false,
-          "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 11
-        },
-        "againstGoals": 16,
-        "forGoals": 18,
-        "forGoalsAway": 0,
-        "goalsDifference": 2,
-        "wins": 4,
-        "winsAway": 0,
-        "draws": 2,
-        "losses": 5,
-        "played": 11,
-        "points": 14,
-        "gameWeekStartingRank": 11,
-        "rank": 11,
-        "rankDelta": 0,
-        "higherWinsInARow": 3,
-        "yellowCards": 18,
-        "redCards": 2,
-        "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_33",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 3
-            }
           },
           {
-            "opponentClubId": "l1_championship_club_2026_90",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 2,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_158",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_1",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 2
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_16",
-            "resultLetter": "d",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
-          }
-        ],
-        "allSeasonResults": [
-          "w",
-          "l",
-          "l",
-          "d",
-          "l",
-          "w",
-          "w",
-          "w",
-          "l",
-          "l",
-          "d",
-          null
-        ]
-      },
-      "12": {
-        "clubId": "l1_championship_club_2026_16",
-        "clubIdentity": {
-          "id": "l1_championship_club_2026_16",
-          "shortId": 16,
-          "name": "Toulouse FC",
-          "officialName": "Toulouse",
-          "shortName": "Toulouse FC",
-          "displayName": "Toulouse Fc",
-          "businessName": "Toulouse FC",
-          "trigram": "TFC",
-          "primaryColor": "#2a1c6d",
-          "secondaryColor": "#FFFFFF",
-          "assets": {
-            "logo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_128x128_a5add8c2d780e5d231b1b2732e313eeb.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_512x512_a7be4e575396227614acc0ed47083503.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_768x768_a4cff640ab69e9471d89ba21b39a3e03.png"
-            },
-            "whiteLogo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_16_128x128_5f537fde304461624897801ca1823a9a.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_16_512x512_25195c2f3a53f0b636512dc39af30a63.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_1_16_768x768_20fdcf38f1431fa117ef41b2e0a7d137.png"
-            }
-          },
-          "preferMonochromeLogo": false,
-          "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 12
-        },
-        "againstGoals": 15,
-        "forGoals": 16,
-        "forGoalsAway": 0,
-        "goalsDifference": 1,
-        "wins": 3,
-        "winsAway": 0,
-        "draws": 5,
-        "losses": 3,
-        "played": 11,
-        "points": 14,
-        "gameWeekStartingRank": 12,
-        "rank": 12,
-        "rankDelta": 0,
-        "higherWinsInARow": 1,
-        "yellowCards": 24,
-        "redCards": 0,
-        "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_26",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 0,
-              "away": 3
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_33",
-            "resultLetter": "d",
-            "side": "home",
-            "score": {
-              "home": 0,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_1",
+            "opponentClubId": "l1_championship_club_2026_13",
             "resultLetter": "l",
             "side": "away",
             "score": {
               "home": 2,
               "away": 0
             }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_15",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 3,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_6",
-            "resultLetter": "d",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
           }
         ],
         "allSeasonResults": [
-          "l",
-          "d",
-          "l",
-          "d",
-          "w",
-          "d",
-          "w",
           "d",
           "l",
           "w",
           "d",
+          "l",
+          "w",
+          "w",
+          "d",
+          "l",
+          "w",
+          "d",
+          "l",
           null
         ]
       },
@@ -1318,32 +1330,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 13
         },
-        "againstGoals": 21,
-        "forGoals": 15,
+        "againstGoals": 22,
+        "forGoals": 17,
         "forGoalsAway": 0,
-        "goalsDifference": -6,
-        "wins": 2,
+        "goalsDifference": -5,
+        "wins": 3,
         "winsAway": 0,
         "draws": 5,
         "losses": 4,
-        "played": 11,
-        "points": 11,
+        "played": 12,
+        "points": 14,
         "gameWeekStartingRank": 13,
         "rank": 13,
         "rankDelta": 0,
-        "higherWinsInARow": 1,
-        "yellowCards": 26,
+        "higherWinsInARow": 2,
+        "yellowCards": 29,
         "redCards": 1,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_16",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 0,
-              "away": 3
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_2",
             "resultLetter": "d",
@@ -1379,6 +1382,15 @@
               "home": 2,
               "away": 3
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_158",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 2,
+              "away": 1
+            }
           }
         ],
         "allSeasonResults": [
@@ -1392,225 +1404,12 @@
           "d",
           "l",
           "d",
+          "w",
           "w",
           null
         ]
       },
       "14": {
-        "clubId": "l1_championship_club_2026_33",
-        "clubIdentity": {
-          "id": "l1_championship_club_2026_33",
-          "shortId": 33,
-          "name": "Estac Troyes",
-          "officialName": "Troyes",
-          "shortName": "Troyes",
-          "displayName": "Estac Troyes",
-          "businessName": "Troyes",
-          "trigram": "TRO",
-          "primaryColor": "#006CB5",
-          "secondaryColor": "#FFFFFF",
-          "assets": {
-            "logo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_128x128_fda89ec63ce6cd3429cf0d4c366bddee.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_512x512_fa84337aa111aaf34990dd2590ba1789.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_768x768_bec7d7958e78388e548c852236075e89.png"
-            },
-            "whiteLogo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/22a7829b-87a8-4392-bdd8-fd5d3bf829a2",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/a6d9dc75-ae90-422a-b4f6-00b69234ea98",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/26f95202-08bb-4688-a761-f0d5bdc2c66f"
-            }
-          },
-          "preferMonochromeLogo": false,
-          "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 14
-        },
-        "againstGoals": 18,
-        "forGoals": 10,
-        "forGoalsAway": 0,
-        "goalsDifference": -8,
-        "wins": 3,
-        "winsAway": 0,
-        "draws": 2,
-        "losses": 6,
-        "played": 11,
-        "points": 11,
-        "gameWeekStartingRank": 14,
-        "rank": 14,
-        "rankDelta": 0,
-        "higherWinsInARow": 1,
-        "yellowCards": 20,
-        "redCards": 0,
-        "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_6",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 3
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_16",
-            "resultLetter": "d",
-            "side": "away",
-            "score": {
-              "home": 0,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_26",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 2,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_13",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 0
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_5",
-            "resultLetter": "w",
-            "side": "home",
-            "score": {
-              "home": 3,
-              "away": 1
-            }
-          }
-        ],
-        "allSeasonResults": [
-          "d",
-          "w",
-          "l",
-          "l",
-          "l",
-          "l",
-          "l",
-          "d",
-          "w",
-          "l",
-          "w",
-          null
-        ]
-      },
-      "15": {
-        "clubId": "l1_championship_club_2026_2",
-        "clubIdentity": {
-          "id": "l1_championship_club_2026_2",
-          "shortId": 2,
-          "name": "AJ Auxerre",
-          "officialName": "Auxerre",
-          "shortName": "AJ Auxerre",
-          "displayName": "Aj Auxerre",
-          "businessName": "AJ Auxerre",
-          "trigram": "AJA",
-          "primaryColor": "#164194",
-          "secondaryColor": "#FFFFFF",
-          "assets": {
-            "logo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_128x128_f25b3b461b1ed57875618ac6f3ea96e8.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_512x512_4bed22ddd777a8b0977284bee7f416a7.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_768x768_ed1502c12ee3e4ea6128a09326aaa2c2.png"
-            },
-            "whiteLogo": {
-              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_4_2_128x128_7fad5191d1f4bc9016b1c17b651a51b4.png",
-              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_4_2_512x512_a8a6eea2fc4f046ed9dc53186631624e.png",
-              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_4_2_768x768_196eade76aa6e152557be7cd9df25d43.png"
-            }
-          },
-          "preferMonochromeLogo": false,
-          "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 15
-        },
-        "againstGoals": 25,
-        "forGoals": 14,
-        "forGoalsAway": 0,
-        "goalsDifference": -11,
-        "wins": 3,
-        "winsAway": 0,
-        "draws": 2,
-        "losses": 6,
-        "played": 11,
-        "points": 11,
-        "gameWeekStartingRank": 15,
-        "rank": 15,
-        "rankDelta": 0,
-        "higherWinsInARow": 2,
-        "yellowCards": 19,
-        "redCards": 2,
-        "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_5",
-            "resultLetter": "w",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 3
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_26",
-            "resultLetter": "d",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_15",
-            "resultLetter": "l",
-            "side": "away",
-            "score": {
-              "home": 5,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_90",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 0,
-              "away": 1
-            }
-          },
-          {
-            "opponentClubId": "l1_championship_club_2026_9",
-            "resultLetter": "d",
-            "side": "away",
-            "score": {
-              "home": 1,
-              "away": 1
-            }
-          }
-        ],
-        "allSeasonResults": [
-          "l",
-          "l",
-          "l",
-          "w",
-          "w",
-          "l",
-          "w",
-          "d",
-          "l",
-          "l",
-          "d",
-          null
-        ]
-      },
-      "16": {
         "clubId": "l1_championship_club_2026_15",
         "clubIdentity": {
           "id": "l1_championship_club_2026_15",
@@ -1639,32 +1438,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 16
         },
-        "againstGoals": 23,
-        "forGoals": 18,
+        "againstGoals": 24,
+        "forGoals": 21,
         "forGoalsAway": 0,
-        "goalsDifference": -5,
-        "wins": 3,
+        "goalsDifference": -3,
+        "wins": 4,
         "winsAway": 0,
         "draws": 1,
         "losses": 7,
-        "played": 11,
-        "points": 10,
-        "gameWeekStartingRank": 16,
-        "rank": 16,
+        "played": 12,
+        "points": 13,
+        "gameWeekStartingRank": 14,
+        "rank": 14,
         "rankDelta": 0,
         "higherWinsInARow": 2,
-        "yellowCards": 21,
+        "yellowCards": 23,
         "redCards": 1,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_13",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 3
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_14",
             "resultLetter": "l",
@@ -1700,6 +1490,15 @@
               "home": 0,
               "away": 1
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_5",
+            "resultLetter": "w",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 3
+            }
           }
         ],
         "allSeasonResults": [
@@ -1713,6 +1512,223 @@
           "l",
           "w",
           "l",
+          "l",
+          "w",
+          null
+        ]
+      },
+      "15": {
+        "clubId": "l1_championship_club_2026_33",
+        "clubIdentity": {
+          "id": "l1_championship_club_2026_33",
+          "shortId": 33,
+          "name": "Estac Troyes",
+          "officialName": "Troyes",
+          "shortName": "Troyes",
+          "displayName": "Estac Troyes",
+          "businessName": "Troyes",
+          "trigram": "TRO",
+          "primaryColor": "#006CB5",
+          "secondaryColor": "#FFFFFF",
+          "assets": {
+            "logo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_128x128_fda89ec63ce6cd3429cf0d4c366bddee.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_512x512_fa84337aa111aaf34990dd2590ba1789.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_768x768_bec7d7958e78388e548c852236075e89.png"
+            },
+            "whiteLogo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/22a7829b-87a8-4392-bdd8-fd5d3bf829a2",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/a6d9dc75-ae90-422a-b4f6-00b69234ea98",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/26f95202-08bb-4688-a761-f0d5bdc2c66f"
+            }
+          },
+          "preferMonochromeLogo": false,
+          "isInFrenchChampionship": true,
+          "gameWeekStartingRank": 14
+        },
+        "againstGoals": 22,
+        "forGoals": 11,
+        "forGoalsAway": 0,
+        "goalsDifference": -11,
+        "wins": 3,
+        "winsAway": 0,
+        "draws": 2,
+        "losses": 7,
+        "played": 12,
+        "points": 11,
+        "gameWeekStartingRank": 15,
+        "rank": 15,
+        "rankDelta": 0,
+        "higherWinsInARow": 1,
+        "yellowCards": 20,
+        "redCards": 0,
+        "seasonResults": [
+          {
+            "opponentClubId": "l1_championship_club_2026_16",
+            "resultLetter": "d",
+            "side": "away",
+            "score": {
+              "home": 0,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_26",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 2,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_13",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 0
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_5",
+            "resultLetter": "w",
+            "side": "home",
+            "score": {
+              "home": 3,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_30",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 4,
+              "away": 1
+            }
+          }
+        ],
+        "allSeasonResults": [
+          "d",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "d",
+          "w",
+          "l",
+          "w",
+          "l",
+          null
+        ]
+      },
+      "16": {
+        "clubId": "l1_championship_club_2026_2",
+        "clubIdentity": {
+          "id": "l1_championship_club_2026_2",
+          "shortId": 2,
+          "name": "AJ Auxerre",
+          "officialName": "Auxerre",
+          "shortName": "AJ Auxerre",
+          "displayName": "Aj Auxerre",
+          "businessName": "AJ Auxerre",
+          "trigram": "AJA",
+          "primaryColor": "#164194",
+          "secondaryColor": "#FFFFFF",
+          "assets": {
+            "logo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_128x128_f25b3b461b1ed57875618ac6f3ea96e8.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_512x512_4bed22ddd777a8b0977284bee7f416a7.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_768x768_ed1502c12ee3e4ea6128a09326aaa2c2.png"
+            },
+            "whiteLogo": {
+              "small": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_4_2_128x128_7fad5191d1f4bc9016b1c17b651a51b4.png",
+              "medium": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_4_2_512x512_a8a6eea2fc4f046ed9dc53186631624e.png",
+              "large": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/whiteLogo/2023_4_2_768x768_196eade76aa6e152557be7cd9df25d43.png"
+            }
+          },
+          "preferMonochromeLogo": false,
+          "isInFrenchChampionship": true,
+          "gameWeekStartingRank": 15
+        },
+        "againstGoals": 27,
+        "forGoals": 14,
+        "forGoalsAway": 0,
+        "goalsDifference": -13,
+        "wins": 3,
+        "winsAway": 0,
+        "draws": 2,
+        "losses": 7,
+        "played": 12,
+        "points": 11,
+        "gameWeekStartingRank": 16,
+        "rank": 16,
+        "rankDelta": 0,
+        "higherWinsInARow": 2,
+        "yellowCards": 22,
+        "redCards": 3,
+        "seasonResults": [
+          {
+            "opponentClubId": "l1_championship_club_2026_26",
+            "resultLetter": "d",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_15",
+            "resultLetter": "l",
+            "side": "away",
+            "score": {
+              "home": 5,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_90",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 0,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_9",
+            "resultLetter": "d",
+            "side": "away",
+            "score": {
+              "home": 1,
+              "away": 1
+            }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_1",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 0,
+              "away": 2
+            }
+          }
+        ],
+        "allSeasonResults": [
+          "l",
+          "l",
+          "l",
+          "w",
+          "w",
+          "l",
+          "w",
+          "d",
+          "l",
+          "l",
+          "d",
           "l",
           null
         ]
@@ -1746,32 +1762,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 17
         },
-        "againstGoals": 23,
-        "forGoals": 9,
+        "againstGoals": 28,
+        "forGoals": 11,
         "forGoalsAway": 0,
-        "goalsDifference": -14,
+        "goalsDifference": -17,
         "wins": 2,
         "winsAway": 0,
         "draws": 2,
-        "losses": 7,
-        "played": 11,
+        "losses": 8,
+        "played": 12,
         "points": 8,
         "gameWeekStartingRank": 17,
         "rank": 17,
         "rankDelta": 0,
         "higherWinsInARow": 1,
-        "yellowCards": 18,
+        "yellowCards": 19,
         "redCards": 1,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_1",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 2,
-              "away": 5
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_7",
             "resultLetter": "d",
@@ -1807,6 +1814,15 @@
               "home": 4,
               "away": 0
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_6",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 2,
+              "away": 5
+            }
           }
         ],
         "allSeasonResults": [
@@ -1818,6 +1834,7 @@
           "l",
           "l",
           "d",
+          "l",
           "l",
           "l",
           "l",
@@ -1853,32 +1870,23 @@
           "isInFrenchChampionship": true,
           "gameWeekStartingRank": 18
         },
-        "againstGoals": 25,
-        "forGoals": 10,
+        "againstGoals": 28,
+        "forGoals": 11,
         "forGoalsAway": 0,
-        "goalsDifference": -15,
+        "goalsDifference": -17,
         "wins": 0,
         "winsAway": 0,
         "draws": 2,
-        "losses": 9,
-        "played": 11,
+        "losses": 10,
+        "played": 12,
         "points": 2,
         "gameWeekStartingRank": 18,
         "rank": 18,
         "rankDelta": 0,
         "higherWinsInARow": 0,
         "yellowCards": 18,
-        "redCards": 3,
+        "redCards": 4,
         "seasonResults": [
-          {
-            "opponentClubId": "l1_championship_club_2026_2",
-            "resultLetter": "l",
-            "side": "home",
-            "score": {
-              "home": 1,
-              "away": 3
-            }
-          },
           {
             "opponentClubId": "l1_championship_club_2026_1",
             "resultLetter": "l",
@@ -1914,6 +1922,15 @@
               "home": 3,
               "away": 1
             }
+          },
+          {
+            "opponentClubId": "l1_championship_club_2026_15",
+            "resultLetter": "l",
+            "side": "home",
+            "score": {
+              "home": 1,
+              "away": 3
+            }
           }
         ],
         "allSeasonResults": [
@@ -1921,6 +1938,7 @@
           "d",
           "l",
           "d",
+          "l",
           "l",
           "l",
           "l",

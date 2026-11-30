@@ -1,8 +1,8 @@
-Ligue 1 2026/27 validation — cutoff 2026-11-27T15:50-03:00
+Ligue 1 2026/27 validation — cutoff 2026-11-30T19:21-03:00
 Coverage: 306/306 official fixtures; 34 rounds × 9 fixtures; 18 clubs.
-Statuses: 99 confirmed finals; 207 nonfinal fixtures, with no nonfinal scores used.
+Statuses: 108 confirmed finals; 198 nonfinal fixtures, with no nonfinal scores used.
 Official LFP standings reconciliation: PASS all 18 club-stat vectors.
-Independent ESPN result cross-check: PASS 99/99 exact STATUS_FULL_TIME scores.
+Independent ESPN result cross-check: PASS 108/108 exact STATUS_FULL_TIME scores.
 Independent ESPN-derived table: PASS all 18/18 club-stat vectors.
-KPIs: 292 goals; BTTS 59/99; Over 2.5 55/99.
+KPIs: 325 goals; BTTS 65/108; Over 2.5 61/108.
 Full fixture calendar and cutoff are regenerated from official LFP API data; no unverified score or kickoff is inferred.

@@ -98,15 +98,15 @@ round,home,home_goals,away_goals,away,status,official_id,official_url,date_local
 11,Paris FC,4,0,Angers SCO,finished,73917,https://ligue1.com/en/match-sheet/l1_championship_match_73917,2026-11-22,15:00,,15:00,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73917
 11,FC Lorient,1,1,Rennes,finished,73913,https://ligue1.com/en/match-sheet/l1_championship_match_73913,2026-11-22,17:15,,17:15,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73913
 11,OM,2,3,LE Mans FC,finished,73914,https://ligue1.com/en/match-sheet/l1_championship_match_73914,2026-11-22,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73914
-12,Brest,,,Paris FC,scheduled,73922,https://ligue1.com/en/match-sheet/l1_championship_match_73922,2026-11-27,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73922
-12,Angers SCO,,,RC Lens,scheduled,73920,https://ligue1.com/en/match-sheet/l1_championship_match_73920,2026-11-28,17:15,,17:15,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73920
-12,Havre AC,,,Strasbourg,scheduled,73923,https://ligue1.com/en/match-sheet/l1_championship_match_73923,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73923
-12,LE Mans FC,,,LOSC,scheduled,73924,https://ligue1.com/en/match-sheet/l1_championship_match_73924,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73924
-12,OGC Nice,,,Troyes,scheduled,73926,https://ligue1.com/en/match-sheet/l1_championship_match_73926,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73926
-12,PSG,,,FC Lorient,scheduled,73927,https://ligue1.com/en/match-sheet/l1_championship_match_73927,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73927
-12,AJ Auxerre,,,OM,scheduled,73921,https://ligue1.com/en/match-sheet/l1_championship_match_73921,2026-11-29,15:00,,15:00,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73921
-12,Toulouse FC,,,Rennes,scheduled,73928,https://ligue1.com/en/match-sheet/l1_championship_match_73928,2026-11-29,17:15,,17:15,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73928
-12,OL,,,AS Monaco,scheduled,73925,https://ligue1.com/en/match-sheet/l1_championship_match_73925,2026-11-29,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73925
+12,Brest,1,0,Paris FC,finished,73922,https://ligue1.com/en/match-sheet/l1_championship_match_73922,2026-11-27,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73922
+12,Angers SCO,2,5,RC Lens,finished,73920,https://ligue1.com/en/match-sheet/l1_championship_match_73920,2026-11-28,17:15,,17:15,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73920
+12,Havre AC,1,3,Strasbourg,finished,73923,https://ligue1.com/en/match-sheet/l1_championship_match_73923,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73923
+12,LE Mans FC,2,1,LOSC,finished,73924,https://ligue1.com/en/match-sheet/l1_championship_match_73924,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73924
+12,OGC Nice,4,1,Troyes,finished,73926,https://ligue1.com/en/match-sheet/l1_championship_match_73926,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73926
+12,PSG,2,0,FC Lorient,finished,73927,https://ligue1.com/en/match-sheet/l1_championship_match_73927,2026-11-28,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73927
+12,AJ Auxerre,0,2,OM,finished,73921,https://ligue1.com/en/match-sheet/l1_championship_match_73921,2026-11-29,15:00,,15:00,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73921
+12,Toulouse FC,3,2,Rennes,finished,73928,https://ligue1.com/en/match-sheet/l1_championship_match_73928,2026-11-29,17:15,,17:15,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73928
+12,OL,1,3,AS Monaco,finished,73925,https://ligue1.com/en/match-sheet/l1_championship_match_73925,2026-11-29,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73925
 13,Toulouse FC,,,PSG,scheduled,73936,https://ligue1.com/en/match-sheet/l1_championship_match_73936,2026-12-04,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73936
 13,LOSC,,,AJ Auxerre,scheduled,73930,https://ligue1.com/en/match-sheet/l1_championship_match_73930,2026-12-05,17:15,,17:15,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73930
 13,RC Lens,,,Havre AC,scheduled,73929,https://ligue1.com/en/match-sheet/l1_championship_match_73929,2026-12-05,20:45,,20:45,https://ma-api.ligue1.fr/championship-match/l1_championship_match_73929

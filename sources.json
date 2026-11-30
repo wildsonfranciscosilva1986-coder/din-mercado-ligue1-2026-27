@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-11-27T15:50-03:00",
+  "cutoff": "2026-11-30T19:21-03:00",
   "primary": [
     {
       "name": "Official LFP fixture calendar",
@@ -9,7 +9,7 @@
     {
       "name": "Official LFP match-sheet API",
       "url": "https://ma-api.ligue1.fr/championship-match/{l1_championship_match_id}",
-      "coverage": "99 FullTime scores, 207 nonfinal fixtures."
+      "coverage": "108 FullTime scores, 198 nonfinal fixtures."
     },
     {
       "name": "Official LFP general standings",
@@ -21,7 +21,7 @@
     {
       "name": "ESPN scoreboard API",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
-      "coverage": "99/99 exact STATUS_FULL_TIME result checks; independent table recomputed from ESPN scores."
+      "coverage": "108/108 exact STATUS_FULL_TIME result checks; independent table recomputed from ESPN scores."
     }
   ]
 }

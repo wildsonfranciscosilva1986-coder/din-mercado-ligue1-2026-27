@@ -98,3 +98,12 @@
 73917,11,Paris FC,4,4,Angers SCO,0,0,STATUS_FULL_TIME,True,401876397,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261122
 73913,11,FC Lorient,1,1,Rennes,1,1,STATUS_FULL_TIME,True,401876401,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261122
 73914,11,OM,2,2,LE Mans FC,3,3,STATUS_FULL_TIME,True,401876400,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261122
+73922,12,Brest,1,1,Paris FC,0,0,STATUS_FULL_TIME,True,401876392,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261127
+73920,12,Angers SCO,2,2,RC Lens,5,5,STATUS_FULL_TIME,True,401876394,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128
+73923,12,Havre AC,1,1,Strasbourg,3,3,STATUS_FULL_TIME,True,401876391,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128
+73924,12,LE Mans FC,2,2,LOSC,1,1,STATUS_FULL_TIME,True,401876390,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128
+73926,12,OGC Nice,4,4,Troyes,1,1,STATUS_FULL_TIME,True,401876388,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128
+73927,12,PSG,2,2,FC Lorient,0,0,STATUS_FULL_TIME,True,401876387,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261128
+73921,12,AJ Auxerre,0,0,OM,2,2,STATUS_FULL_TIME,True,401876393,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129
+73928,12,Toulouse FC,3,3,Rennes,2,2,STATUS_FULL_TIME,True,401876386,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129
+73925,12,OL,1,1,AS Monaco,3,3,STATUS_FULL_TIME,True,401876389,https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129
