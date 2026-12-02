@@ -1,6 +1,6 @@
 {
   "url": "https://ma-api.ligue1.fr/championship-standings/1/general?season=2026",
-  "retrieved_at_brt": "2026-11-30T19:21-03:00",
+  "retrieved_at_brt": "2026-12-02T03:47-03:00",
   "payload": {
     "competitionType": "championship",
     "season": 2026,
@@ -248,7 +248,7 @@
           },
           "preferMonochromeLogo": true,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 5
+          "gameWeekStartingRank": 3
         },
         "againstGoals": 17,
         "forGoals": 26,
@@ -356,7 +356,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 6
+          "gameWeekStartingRank": 4
         },
         "againstGoals": 12,
         "forGoals": 20,
@@ -464,7 +464,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 3
+          "gameWeekStartingRank": 5
         },
         "againstGoals": 10,
         "forGoals": 15,
@@ -572,7 +572,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 7
+          "gameWeekStartingRank": 6
         },
         "againstGoals": 16,
         "forGoals": 21,
@@ -680,7 +680,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 4
+          "gameWeekStartingRank": 7
         },
         "againstGoals": 12,
         "forGoals": 17,
@@ -896,7 +896,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 11
+          "gameWeekStartingRank": 9
         },
         "againstGoals": 18,
         "forGoals": 23,
@@ -1004,7 +1004,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 12
+          "gameWeekStartingRank": 10
         },
         "againstGoals": 17,
         "forGoals": 19,
@@ -1112,7 +1112,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 9
+          "gameWeekStartingRank": 11
         },
         "againstGoals": 25,
         "forGoals": 24,
@@ -1220,7 +1220,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 10
+          "gameWeekStartingRank": 12
         },
         "againstGoals": 11,
         "forGoals": 10,
@@ -1436,7 +1436,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 16
+          "gameWeekStartingRank": 14
         },
         "againstGoals": 24,
         "forGoals": 21,
@@ -1544,7 +1544,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 14
+          "gameWeekStartingRank": 15
         },
         "againstGoals": 22,
         "forGoals": 11,
@@ -1652,7 +1652,7 @@
           },
           "preferMonochromeLogo": false,
           "isInFrenchChampionship": true,
-          "gameWeekStartingRank": 15
+          "gameWeekStartingRank": 16
         },
         "againstGoals": 27,
         "forGoals": 14,
